@@ -6,8 +6,8 @@
 <!ENTITY launch "Settings/LabelInjector">
 <!ENTITY plugdir "/usr/local/emhttp/plugins/&name;">
 <!ENTITY pluginURL "https://raw.githubusercontent.com/&github;/main/&name;.plg">
-<!ENTITY version "2026.03.17">
-<!ENTITY md5 "401c049f1993118cefc9e1afac982979">
+<!ENTITY version "2026.12.19">
+<!ENTITY md5 "fb16e78132d67e370abed6eabf1e5c3f">
 ]>
 
 <PLUGIN name="&name;" author="&author;" version="&version;" launch="&launch;" pluginURL="&pluginURL;" min="7.2.0">

@@ -30,3 +30,7 @@ Before it updates it will backup the template being used just incase something d
 ![form](images/form.png)
 
 If you find this happen you should be able to restore the backup via `/boot/config/plugins/dockerMan/templates-user/my-TEMPLATE_NAME.DATE.bak`
+
+---
+
+[Buy me a beer](https://buymeacoffee.com/phyzical)
